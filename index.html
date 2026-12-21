@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Port<span>folio.</span></h2>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+            <h1>I'm <span>Abinaya</span></h1>
+            
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                I create beautiful, modern and responsive
+                websites using web technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-circle">
+  <img src ="images.jpg"
+       alt="My profile photo"
+       style="width: 250px; height: 250px; border-radius: 50%;">
+                </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                Hello! I'm a passionate web developer who loves
+                creating attractive and user-friendly websites.
+
+                I enjoy learning new technologies and building
+                creative projects that solve real-world problems.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill">
+                <h3>HTML</h3>
+                <div class="progress">
+                    <div style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <div class="progress">
+                    <div style="width:85%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <div class="progress">
+                    <div style="width:75%"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <h3>Responsive Design</h3>
+                <div class="progress">
+                    <div style="width:80%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Website Design</h3>
+                <p>A modern and responsive website design.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🧮</div>
+                <h3>Calculator</h3>
+                <p>A simple calculator built using JavaScript.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🛒</div>
+                <h3>Shopping Website</h3>
+                <p>An attractive online shopping website UI.</p>
+                <a href="#contact">Learn More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Your Email" required>
+
+            <textarea id="message"
+                placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+        </form>
+
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
